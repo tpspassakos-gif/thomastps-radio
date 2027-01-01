@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ThomasTPS Radio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+main { width: 90%; max-width: 650px; padding: 40px 20px; }
+h1 { font-size: 42px; margin-bottom: 10px; }
+h1 span { color: #dd832b; }
+.tagline { color: #bbb; letter-spacing: 3px; }
+.player {
+  margin-top: 45px;
+  padding: 20px;
+  background: #1d1d1d;
+  border: 1px solid #dd832b;
+  border-radius: 14px;
+}
+footer { margin-top: 45px; color: #777; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Thomas<span>TPS</span> Radio</h1>
+  <div class="tagline">FEEL THE MUSIC</div>
+
+  <div class="player">
+    <div data-type="newStreamPlayer"
+      data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
+      data-theme="light"
+      data-color="e81e4d"
+      data-channelId=""
+      class="cstrEmbed">
+      <a href="https://www.caster.fm">Radio Streaming</a>
+    </div>
+    <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
+  </div>
+
+  <footer>© 2027 ThomasTPS Radio. All Rights Reserved.</footer>
+</main>
+</body>
+</html>
