@@ -15,8 +15,8 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    linear-gradient(rgba(0,0,0,0.18), rgba(0,0,0,0.35)),
-   url("radio%20cover.png") center center / cover fixed;
+    linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.45)),
+    url("radio%20cover.png") center center / cover fixed;
   font-family: Arial, sans-serif;
   display: flex;
   align-items: center;
@@ -26,7 +26,7 @@ body {
 
 main {
   width: 100%;
-  max-width: 720px;
+  max-width: 850px;
   padding: 28px;
   background: rgba(10,10,10,0.78);
   border: 1px solid rgba(221,131,43,0.75);
@@ -62,21 +62,20 @@ footer {
 </head>
 
 <body>
-
 <main>
 
   <div class="player">
-    <div data-type="newStreamPlayer"
+    <div
+      data-type="podcastsPlayer"
       data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
       data-theme="light"
-      data-color="dd832b"
-      data-channelId=""
+      data-color="E87C1E"
+      data-channelId="a3992014-1146-42a9-be40-331a6c561b57"
       class="cstrEmbed">
-      <a href="https://www.caster.fm">Radio Streaming</a>
-      <a href="https://www.caster.fm">Radio Hosting</a>
+      <a href="https://www.caster.fm">Shoutcast Hosting</a>
       <a href="https://www.caster.fm">Stream Hosting</a>
+      <a href="https://www.caster.fm">Radio Server Hosting</a>
     </div>
-
     <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
   </div>
 
@@ -85,6 +84,5 @@ footer {
   </footer>
 
 </main>
-
 </body>
 </html>
