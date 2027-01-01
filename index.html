@@ -4,8 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090a0c">
-<title>ThomasTPS Radio | Feel the Music</title>
+<title>ThomasTPS Radio</title>
 
 <style>
 * {
@@ -15,100 +14,47 @@
 html, body {
   margin: 0;
   min-height: 100%;
-  width: 100%;
 }
 
 body {
   min-height: 100vh;
   min-height: 100svh;
-  background:
-    radial-gradient(ellipse at 50% 45%, #202020 0%, #101113 48%, #08090b 100%);
+  background: #101010 url("cover1.jpg") center center / cover no-repeat;
+  background-attachment: fixed;
   color: #fff;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Arial, sans-serif;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  overflow-x: hidden;
-  position: relative;
-  padding: 40px 24px 25px;
-}
-
-/* Orange wave background */
-.waves {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.72;
-}
-
-.waves path {
-  fill: none;
-  stroke: #f47713;
-  stroke-width: 1.1;
-  opacity: 0.48;
-}
-
-.waves path:nth-child(2) {
-  opacity: 0.28;
-  stroke-width: 1.5;
-}
-
-.waves path:nth-child(3) {
-  opacity: 0.18;
+  padding: 24px;
 }
 
 main {
-  position: relative;
-  z-index: 1;
   width: 100%;
-  max-width: 1050px;
+  max-width: 850px;
+  padding: 30px;
   text-align: center;
-  margin: auto;
-}
-
-header {
-  margin-bottom: 65px;
+  background: rgba(10, 10, 10, 0.78);
+  border: 1px solid rgba(221, 131, 43, 0.65);
+  border-radius: 18px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.35);
 }
 
 h1 {
-  margin: 0;
-  font-size: clamp(34px, 5.5vw, 66px);
+  margin: 0 0 12px;
+  font-size: clamp(30px, 5vw, 48px);
   font-weight: 700;
-  letter-spacing: -1.5px;
 }
 
 h1 span {
-  color: #f47713;
+  color: #dd832b;
 }
 
 .tagline {
-  margin-top: 17px;
-  color: #d8d8d8;
-  font-size: clamp(12px, 2vw, 19px);
-  letter-spacing: clamp(4px, 1vw, 9px);
-}
-
-.player-card {
-  width: 100%;
-  max-width: 900px;
-  margin: auto;
-  padding: 28px;
-  background: rgba(12, 13, 15, 0.88);
-  border: 1px solid #f47713;
-  border-radius: 22px;
-  box-shadow: 0 12px 55px rgba(0,0,0,0.55),
-              0 0 20px rgba(244,119,19,0.12);
-}
-
-.player-title {
-  color: #f47713;
-  font-size: 15px;
+  margin-bottom: 35px;
+  color: #ccc;
   letter-spacing: 5px;
-  margin-bottom: 22px;
+  font-size: 13px;
 }
 
 .player {
@@ -118,125 +64,53 @@ h1 span {
 }
 
 footer {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  margin-top: 65px;
-  text-align: center;
+  margin-top: 25px;
   color: #aaa;
   font-size: 12px;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
 }
 
-/* Tablet */
-@media (max-width: 800px) {
-  body {
-    padding: 35px 22px;
-  }
-
-  header {
-    margin-bottom: 45px;
-  }
-
-  .player-card {
-    padding: 22px;
-  }
-
-  footer {
-    margin-top: 45px;
-  }
-}
-
-/* Mobile */
 @media (max-width: 600px) {
   body {
-    padding: 28px 15px 22px;
+    padding: 12px;
+    background-attachment: scroll;
   }
 
   main {
-    width: 100%;
-  }
-
-  header {
-    margin-bottom: 38px;
-  }
-
-  h1 {
-    font-size: clamp(29px, 8vw, 42px);
-    letter-spacing: -1px;
+    padding: 20px 12px;
   }
 
   .tagline {
-    font-size: 11px;
-    letter-spacing: 4px;
-    margin-top: 13px;
-  }
-
-  .player-card {
-    padding: 17px 12px;
-    border-radius: 16px;
-  }
-
-  .player-title {
-    font-size: 12px;
     letter-spacing: 3px;
-    margin-bottom: 16px;
-  }
-
-  footer {
-    margin-top: 38px;
-    font-size: 10px;
-    letter-spacing: 1px;
-  }
-
-  .waves {
-    opacity: 0.48;
+    margin-bottom: 25px;
   }
 }
 </style>
 </head>
 
 <body>
-
-<svg class="waves" viewBox="0 0 1600 900"
-     preserveAspectRatio="xMidYMid slice"
-     aria-hidden="true">
-  <path d="M-100 450 C180 100 300 800 560 470 S950 180 1150 450 S1450 750 1700 380"/>
-  <path d="M-100 490 C180 140 300 840 560 510 S950 220 1150 490 S1450 790 1700 420"/>
-  <path d="M-100 410 C180 60 300 760 560 430 S950 140 1150 410 S1450 710 1700 340"/>
-</svg>
-
 <main>
 
-  <header>
-    <h1>Thomas<span>TPS</span> Radio</h1>
-    <div class="tagline">FEEL THE MUSIC</div>
-  </header>
+  <h1>Thomas<span>TPS</span> Radio</h1>
+  <div class="tagline">FEEL THE MUSIC</div>
 
-  <section class="player-card">
-    <div class="player-title">◉ &nbsp; LISTEN LIVE</div>
-
-    <div class="player">
-      <div data-type="newStreamPlayer"
-        data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
-        data-theme="light"
-        data-color="dd832b"
-        data-channelId=""
-        class="cstrEmbed">
-        <a href="https://www.caster.fm">Radio Streaming</a>
-        <a href="https://www.caster.fm">Radio Hosting</a>
-        <a href="https://www.caster.fm">Stream Hosting</a>
-      </div>
+  <div class="player">
+    <div data-type="newStreamPlayer"
+      data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
+      data-theme="light"
+      data-color="dd832b"
+      data-channelId=""
+      class="cstrEmbed">
+      <a href="https://www.caster.fm">Radio Streaming</a>
+      <a href="https://www.caster.fm">Radio Hosting</a>
+      <a href="https://www.caster.fm">Stream Hosting</a>
     </div>
-  </section>
+  </div>
+
+  <footer>© 2027 ThomasTPS Radio · FEEL THE MUSIC</footer>
 
 </main>
 
-<footer>
-  © 2027 ThomasTPS Radio · FEEL THE MUSIC
-</footer>
-
 <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
-
 </body>
 </html>
