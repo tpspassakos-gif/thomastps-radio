@@ -7,78 +7,85 @@
 <title>ThomasTPS Radio</title>
 
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
   min-height: 100vh;
   background:
-    linear-gradient(rgba(0,0,0,0.38), rgba(0,0,0,0.65)),
-    url("476ba1fd-9945-4a30-8972-0182431667c7.png") center center / cover fixed;
-  color: white;
+    linear-gradient(rgba(0,0,0,0.18), rgba(0,0,0,0.35)),
+    url("476ba1fd-9945-4a30-8972-0182431667c7.png")
+    center center / cover no-repeat fixed;
   font-family: Arial, sans-serif;
   display: flex;
   align-items: center;
   justify-content: center;
-  text-align: center;
+  padding: 25px;
 }
 
 main {
-  width: 94%;
-  max-width: 850px;
-  padding: 35px 20px;
-  background: rgba(0,0,0,0.35);
+  width: 100%;
+  max-width: 720px;
+  padding: 28px;
+  background: rgba(10,10,10,0.78);
+  border: 1px solid rgba(221,131,43,0.75);
   border-radius: 18px;
-}
-
-h1 {
-  font-size: clamp(32px, 6vw, 52px);
-  margin-bottom: 10px;
-}
-
-h1 span { color: #dd832b; }
-
-.tagline {
-  color: #eee;
-  letter-spacing: 4px;
+  box-shadow: 0 12px 45px rgba(0,0,0,0.4);
 }
 
 .player {
-  margin-top: 40px;
-  padding: 20px;
-  background: rgba(20,20,20,0.92);
-  border: 1px solid #dd832b;
-  border-radius: 14px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
 }
 
 footer {
-  margin-top: 35px;
+  margin-top: 22px;
+  text-align: center;
   color: #ddd;
-  font-size: 13px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+    background-attachment: scroll;
+  }
+
+  main {
+    padding: 12px;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <main>
-  <h1>Thomas<span>TPS</span> Radio</h1>
-  <div class="tagline">FEEL THE MUSIC</div>
 
   <div class="player">
     <div data-type="newStreamPlayer"
       data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
       data-theme="light"
-      data-color="e81e4d"
+      data-color="dd832b"
       data-channelId=""
       class="cstrEmbed">
-      <a href="https://www.caster.fm">Shoutcast Hosting</a>
+      <a href="https://www.caster.fm">Radio Streaming</a>
+      <a href="https://www.caster.fm">Radio Hosting</a>
       <a href="https://www.caster.fm">Stream Hosting</a>
-      <a href="https://www.caster.fm">Radio Server Hosting</a>
     </div>
+
     <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
   </div>
 
-  <footer>© 2027 ThomasTPS Radio. All Rights Reserved.</footer>
+  <footer>
+    © 2027 ThomasTPS Radio · FEEL THE MUSIC
+  </footer>
+
 </main>
+
 </body>
 </html>
