@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ThomasTPS Radio</title>
+<meta name="theme-color" content="#101010">
+<title>ThomasTPS Radio | Feel the Music</title>
 
 <style>
 * {
@@ -14,36 +15,69 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background:
-    linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.45)),
-    url("radio%20cover.png") center center / cover fixed;
+  padding: 35px 18px;
   font-family: Arial, sans-serif;
+  color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 25px;
+  background:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.65)),
+    url("radio%20cover.png") center center / cover fixed;
 }
 
 main {
   width: 100%;
-  max-width: 850px;
-  padding: 28px;
-  background: rgba(10,10,10,0.78);
-  border: 1px solid rgba(221,131,43,0.75);
-  border-radius: 18px;
-  box-shadow: 0 12px 45px rgba(0,0,0,0.4);
+  max-width: 820px;
+  text-align: center;
+  padding: 42px 35px 30px;
+  background: rgba(12,12,12,.84);
+  border: 1px solid rgba(232,124,30,.65);
+  border-radius: 22px;
+  box-shadow: 0 20px 65px rgba(0,0,0,.55);
+  backdrop-filter: blur(5px);
+}
+
+.brand {
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 10px;
+}
+
+.brand span {
+  color: #e87c1e;
+}
+
+.tagline {
+  color: #e6c29f;
+  font-size: 13px;
+  letter-spacing: 5px;
+  margin-bottom: 38px;
 }
 
 .player {
-  width: 100%;
+  background: rgba(25,25,25,.96);
+  border: 1px solid #e87c1e;
+  border-radius: 14px;
+  padding: 15px;
   overflow: hidden;
-  border-radius: 10px;
+}
+
+.player-label {
+  color: #e87c1e;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.cstrEmbed {
+  width: 100%;
 }
 
 footer {
-  margin-top: 22px;
-  text-align: center;
-  color: #ddd;
+  margin-top: 28px;
+  color: #aaa;
   font-size: 12px;
   letter-spacing: 1px;
 }
@@ -55,7 +89,12 @@ footer {
   }
 
   main {
-    padding: 12px;
+    padding: 30px 14px 22px;
+  }
+
+  .tagline {
+    letter-spacing: 3px;
+    margin-bottom: 28px;
   }
 }
 </style>
@@ -64,20 +103,33 @@ footer {
 <body>
 <main>
 
-  <div class="player">
-    <div
-      data-type="podcastsPlayer"
-      data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
-      data-theme="light"
-      data-color="E87C1E"
-      data-channelId="a3992014-1146-42a9-be40-331a6c561b57"
-      class="cstrEmbed">
-      <a href="https://www.caster.fm">Shoutcast Hosting</a>
-      <a href="https://www.caster.fm">Stream Hosting</a>
-      <a href="https://www.caster.fm">Radio Server Hosting</a>
-    </div>
-    <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
+  <div class="brand">
+    Thomas<span>TPS</span> Radio
   </div>
+
+  <div class="tagline">
+    FEEL THE MUSIC
+  </div>
+
+  <section class="player">
+    <div class="player-label">LISTEN LIVE</div>
+
+    <div
+      data-type="newStreamPlayer"
+      data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
+      data-theme="dark"
+      data-color="E87C1E"
+      data-channelId=""
+      class="cstrEmbed">
+
+      <a href="https://www.caster.fm">Radio Streaming</a>
+      <a href="https://www.caster.fm">Radio Hosting</a>
+      <a href="https://www.caster.fm">Stream Hosting</a>
+
+    </div>
+
+    <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
+  </section>
 
   <footer>
     © 2027 ThomasTPS Radio · FEEL THE MUSIC
