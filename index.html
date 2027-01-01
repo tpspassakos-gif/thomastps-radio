@@ -57,12 +57,23 @@ h1 span {
   font-size: 13px;
 }
 
+/* Player: scale the complete widget */
 .player {
-  width: 80%;
-  max-width: 650px;
-  margin: 0 auto;
-  overflow: hidden;
-  border-radius: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow: visible;
+}
+
+.player-inner {
+  width: 100%;
+  transform: scale(0.8);
+  transform-origin: center center;
+  margin: -35px 0;
+}
+
+.player-inner .cstrEmbed {
+  width: 100%;
 }
 
 footer {
@@ -87,8 +98,9 @@ footer {
     margin-bottom: 25px;
   }
 
-  .player {
-    width: 100%;
+  .player-inner {
+    transform: scale(0.88);
+    margin: -20px 0;
   }
 }
 </style>
@@ -101,15 +113,17 @@ footer {
   <div class="tagline">FEEL THE MUSIC</div>
 
   <div class="player">
-    <div data-type="newStreamPlayer"
-      data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
-      data-theme="dark"
-      data-color="dd832b"
-      data-channelId="a3992014-1146-42a9-be40-331a6c561b57"
-      class="cstrEmbed">
-      <a href="https://www.caster.fm">Shoutcast Hosting</a>
-      <a href="https://www.caster.fm">Stream Hosting</a>
-      <a href="https://www.caster.fm">Radio Server Hosting</a>
+    <div class="player-inner">
+      <div data-type="newStreamPlayer"
+        data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
+        data-theme="dark"
+        data-color="dd832b"
+        data-channelId="a3992014-1146-42a9-be40-331a6c561b57"
+        class="cstrEmbed">
+        <a href="https://www.caster.fm">Shoutcast Hosting</a>
+        <a href="https://www.caster.fm">Stream Hosting</a>
+        <a href="https://www.caster.fm">Radio Server Hosting</a>
+      </div>
     </div>
   </div>
 
