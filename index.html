@@ -5,12 +5,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ThomasTPS Radio</title>
+
 <style>
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
   min-height: 100vh;
-  background: #101010;
+  background:
+    linear-gradient(rgba(0,0,0,0.38), rgba(0,0,0,0.65)),
+    url("476ba1fd-9945-4a30-8972-0182431667c7.png") center center / cover fixed;
   color: white;
   font-family: Arial, sans-serif;
   display: flex;
@@ -18,20 +22,43 @@ body {
   justify-content: center;
   text-align: center;
 }
-main { width: 90%; max-width: 650px; padding: 40px 20px; }
-h1 { font-size: 42px; margin-bottom: 10px; }
+
+main {
+  width: 94%;
+  max-width: 850px;
+  padding: 35px 20px;
+  background: rgba(0,0,0,0.35);
+  border-radius: 18px;
+}
+
+h1 {
+  font-size: clamp(32px, 6vw, 52px);
+  margin-bottom: 10px;
+}
+
 h1 span { color: #dd832b; }
-.tagline { color: #bbb; letter-spacing: 3px; }
+
+.tagline {
+  color: #eee;
+  letter-spacing: 4px;
+}
+
 .player {
-  margin-top: 45px;
+  margin-top: 40px;
   padding: 20px;
-  background: #1d1d1d;
+  background: rgba(20,20,20,0.92);
   border: 1px solid #dd832b;
   border-radius: 14px;
 }
-footer { margin-top: 45px; color: #777; font-size: 13px; }
+
+footer {
+  margin-top: 35px;
+  color: #ddd;
+  font-size: 13px;
+}
 </style>
 </head>
+
 <body>
 <main>
   <h1>Thomas<span>TPS</span> Radio</h1>
