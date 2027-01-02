@@ -58,22 +58,6 @@ h1 span {
   border-radius: 10px;
 }
 
-.chat {
-  width: 100%;
-  max-width: 650px;
-  margin: 25px auto 0;
-  overflow: hidden;
-  border-radius: 10px;
-  background: rgba(10, 10, 10, 0.5);
-}
-
-.chat iframe {
-  display: block;
-  width: 100%;
-  height: 450px;
-  border: 0;
-}
-
 footer {
   margin-top: 25px;
   color: #aaa;
@@ -81,8 +65,43 @@ footer {
   letter-spacing: 1px;
 }
 
-/* Mobile and tablet layout */
-@media (max-width: 900px) {
+/* Vertical chat on the right */
+.chat {
+  position: fixed;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 280px;
+  height: 480px;
+  z-index: 1000;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  border: 1px solid rgba(221, 131, 43, 0.5);
+}
+
+.chat iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+  .chat {
+    width: 230px;
+    height: 420px;
+    right: 8px;
+  }
+
+  main {
+    max-width: 650px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
   body {
     min-height: 100svh;
     padding: 12px;
@@ -110,12 +129,11 @@ footer {
   }
 
   .chat {
+    position: static;
+    transform: none;
     width: 100%;
-    margin-top: 20px;
-  }
-
-  .chat iframe {
-    height: 400px;
+    height: 350px;
+    margin: 20px auto 0;
   }
 
   footer {
@@ -146,25 +164,26 @@ footer {
     </div>
   </div>
 
-  <!-- ThomasTPS Radio Chat -->
-  <div class="chat">
-    <iframe
-      src="https://www3.cbox.ws/box/?boxid=3563509&boxtag=qGErob"
-      allowtransparency="yes"
-      allow="autoplay"
-      frameborder="0"
-      marginheight="0"
-      marginwidth="0"
-      scrolling="auto">
-    </iframe>
-  </div>
-
   <footer>
     © 2027 ThomasTPS Radio · FEEL THE MUSIC
   </footer>
 
 </main>
 
+<!-- Vertical Cbox Chat -->
+<div class="chat">
+  <iframe
+    src="https://www3.cbox.ws/box/?boxid=3563509&boxtag=qGErob"
+    allowtransparency="yes"
+    allow="autoplay"
+    frameborder="0"
+    marginheight="0"
+    marginwidth="0"
+    scrolling="auto">
+  </iframe>
+</div>
+
 <script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
+
 </body>
 </html>
