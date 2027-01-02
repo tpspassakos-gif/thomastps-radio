@@ -65,14 +65,38 @@ footer {
   letter-spacing: 1px;
 }
 
+/* Mobile layout */
 @media (max-width: 600px) {
   body {
+    min-height: 100svh;
     padding: 12px;
     background-attachment: scroll;
+    background-size: auto 100svh;
+    background-position: center top;
   }
 
   main {
-    padding: 20px 12px;
+    width: 100%;
+    max-width: 440px;
+    padding: 18px 10px;
+    margin-top: -25px;
+    background: rgba(10, 10, 10, 0.88);
+  }
+
+  h1 {
+    font-size: clamp(25px, 7vw, 34px);
+    margin-bottom: 16px;
+  }
+
+  .player {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  footer {
+    margin-top: 16px;
+    font-size: 10px;
+    letter-spacing: 0.5px;
   }
 }
 </style>
