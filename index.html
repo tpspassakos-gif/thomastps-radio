@@ -1,72 +1,6 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ThomasTPS Radio</title>
-
-<style>
-* {
-  box-sizing: border-box;
-}
-
-html, body {
-  margin: 0;
-  min-height: 100%;
-}
-
-body {
-  min-height: 100vh;
-  min-height: 100svh;
-  background: #101010 url("cover 200.png") center center / cover no-repeat;
-  background-attachment: fixed;
-  color: #fff;
-  font-family: Arial, sans-serif;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-}
-
-main {
-  width: 100%;
-  max-width: 850px;
-  padding: 30px;
-  text-align: center;
-  background: rgba(10, 10, 10, 0.78);
-  border: 1px solid rgba(221, 131, 43, 0.65);
-  border-radius: 18px;
-  box-shadow: 0 15px 50px rgba(0,0,0,0.35);
-}
-
-h1 {
-  margin: 0 0 10px;
-  font-size: clamp(30px, 5vw, 48px);
-  font-weight: 700;
-}
-
-h1 span {
-  color: #dd832b;
-}
-
-.player {
-  width: 100%;
-  max-width: 650px;
-  margin: 0 auto;
-  overflow: hidden;
-  border-radius: 10px;
-}
-
-footer {
-  margin-top: 25px;
-  color: #aaa;
-  font-size: 12px;
-  letter-spacing: 1px;
-}
-
-/* Mobile layout */
-@media (max-width: 600px) {
+/* Mobile and tablet layout */
+@media (max-width: 900px) {
   body {
     min-height: 100svh;
     padding: 12px;
@@ -77,14 +11,14 @@ footer {
 
   main {
     width: 100%;
-    max-width: 440px;
-    padding: 18px 10px;
-    margin-top: -25px;
+    max-width: 650px;
+    padding: 20px 12px;
+    margin-top: -20px;
     background: rgba(10, 10, 10, 0.88);
   }
 
   h1 {
-    font-size: clamp(25px, 7vw, 34px);
+    font-size: clamp(25px, 5vw, 38px);
     margin-bottom: 16px;
   }
 
@@ -94,39 +28,8 @@ footer {
   }
 
   footer {
-    margin-top: 16px;
+    margin-top: 18px;
     font-size: 10px;
     letter-spacing: 0.5px;
   }
 }
-</style>
-</head>
-
-<body>
-<main>
-
-  <h1>Thomas<span>TPS</span> Radio</h1>
-
-  <div class="player">
-    <div data-type="newStreamPlayer"
-      data-publicToken="6cadc684-d55c-4d89-9ef5-e473912428cf"
-      data-theme="dark"
-      data-color="DA5412"
-      data-channelId="a3992014-1146-42a9-be40-331a6c561b57"
-      data-rendered="false"
-      class="cstrEmbed">
-      <a href="https://www.caster.fm">Shoutcast Hosting</a>
-      <a href="https://www.caster.fm">Stream Hosting</a>
-      <a href="https://www.caster.fm">Radio Server Hosting</a>
-    </div>
-  </div>
-
-  <footer>
-    © 2027 ThomasTPS Radio · FEEL THE MUSIC
-  </footer>
-
-</main>
-
-<script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
-</body>
-</html>
